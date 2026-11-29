@@ -343,11 +343,14 @@ async function fetchTtsOnce(
       ? {
           dialogueTurns: dialogue.map((d) => {
             const profile = getMascotVoiceProfile(d.speaker);
+            const combinedStyle = d.styleOverride
+              ? `${profile.style} ${d.styleOverride}`
+              : profile.style;
             return {
               speaker: profile.mascotName,
               voiceName: profile.voiceName,
               text: d.text,
-              style: d.styleOverride || profile.style,
+              style: combinedStyle,
             };
           }),
         }

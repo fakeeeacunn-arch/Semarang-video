@@ -40,7 +40,7 @@ export const LOCKED_PRESET = {
   companionVoice: {
     voiceName: 'Fenrir',
     style:
-      'Lively, cheerful, expressive Indonesian mascot from Semarang with crisp warm character, playful enthusiasm, and natural Indonesian conversational rhythm.',
+      'Thick, consistent Central Javanese Semarangan medhok accent on every single word—warm rounded Javanese vowels, unmistakable Javanese medhok dental and retroflex consonants (d, t, dh, th, b, g), cheerful Semarangan storytelling cadence. Keep the authentic Javanese medhok accent 100% steady from start to finish without ever reverting to Jakarta or neutral Indonesian.',
     mascotName: 'Mas Lum',
     mascotRole: 'Si Lumpia Semarang',
   },

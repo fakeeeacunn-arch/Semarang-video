@@ -231,7 +231,7 @@ async function requestGeminiMultiSpeakerTts(turns: DialogueTurnPayload[]): Promi
       {
         role: 'user',
         parts: turns.map((t) => ({
-          text: `${t.speaker}: ${t.text}`,
+          text: t.text,
           speechMetadata: {
             speaker: t.speaker,
             style: t.style || DEFAULT_STYLE,
@@ -332,7 +332,7 @@ async function requestGeminiLiveTts(text: string, voiceName: string): Promise<Ca
             },
           },
           systemInstruction:
-            'You are Joni, a warm, cheerful Indonesian male tour guide. Read ONLY the exact Indonesian text provided by the user aloud verbatim, with natural friendly pacing and zero extra commentary.',
+            'Read ONLY the exact Indonesian text provided by the user aloud verbatim, matching the character voice style with natural pacing and zero extra commentary.',
         },
         callbacks: {
           onmessage: (message: LiveServerMessage) => {
@@ -459,7 +459,7 @@ async function generateTtsAudio(
 }
 
 async function generateDialogueTtsAudio(turns: DialogueTurnPayload[]): Promise<CachedAudio> {
-  const cacheKey = `multi::${turns
+  const cacheKey = `multi-v2::${turns
     .map((t) => `${t.speaker}:${t.voiceName}:${t.style || ''}:${t.text}`)
     .join('|')}`;
   const memCached = ttsCache.get(cacheKey);

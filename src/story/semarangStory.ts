@@ -85,7 +85,9 @@ export const SEMARANG_STORY: StoryPack = {
   },
   hookAlertWords: [
     'waduh',
-    'tunggu',
+    'sik',
+    'tho',
+    'jebul',
     'seperempatnya',
     'seperempat',
     'hah',
@@ -122,6 +124,13 @@ export const SEMARANG_STORY: StoryPack = {
     'peta',
     'kota',
     'kabupaten',
+    'jembar',
+    'tenan',
+    'apik',
+    'saiki',
+    'ojo',
+    'lali',
+    'lur',
     'like',
     'follow',
     'komen',
@@ -465,15 +474,15 @@ export const SEMARANG_STORY: StoryPack = {
         {
           speaker: 'maslum',
           pose: 'shout',
-          text: 'WADUH?! Tunggu dulu, Joni! Kota Semarang dulu luasnya cuma seperempatnya sekarang?!',
+          text: 'WADUH?! Sik tho! Kota Semarang dulu luasnya jebul cuma seperempatnya sekarang to?!',
           target: { point: [482, 282] },
           styleOverride:
-            'Explosive, panicked, comedic gasp and loud shock on "WADUH?!", breathless disbelief of a cheerful Semarang lumpia mascot discovering his city used to be tiny.',
+            'Explosive, panicked, comedic gasp and loud shock on "WADUH?!", spoken in a thick Central Javanese Semarangan medhok accent.',
         },
         {
           speaker: 'joni',
           pose: 'shout',
-          text: 'Bener banget, Mas Lum! Kenalin warga Semarang, aku Joni dan ini Mas Lum si Lumpia Semarang!',
+          text: 'Bener banget! Kenalin warga Semarang, aku Joni dan ini Mas Lum si Lumpia Semarang!',
           target: { point: [450, 265], midPoint: [504, 232] },
           styleOverride:
             'Boisterous, warm, excited Indonesian young male tour guide welcoming viewers right after a dramatic comedic shock.',
@@ -487,12 +496,12 @@ export const SEMARANG_STORY: StoryPack = {
         {
           speaker: 'maslum',
           pose: 'point',
-          text: 'Pantesan! Berarti Tugu, Mijen, Gunungpati, sampai Genuk waktu itu masih ikut Kendal, Kabupaten Semarang, dan Demak!',
+          text: 'Pantesan wae! Berarti Tugu, Mijen, Gunungpati, sampai Genuk waktu itu masih ikut Kendal, Kabupaten Semarang, karo Demak lho!',
           target: { point: [272, 444], midPoint: [672, 236] },
         },
       ],
       narration:
-        'WADUH?! Tunggu dulu, Joni! Kota Semarang dulu luasnya cuma seperempatnya sekarang?! Bener banget, Mas Lum! Kenalin warga Semarang, aku Joni dan ini Mas Lum si Lumpia Semarang! Sebelum 1976, Kota Semarang cuma punya lima kecamatan inti sekitar sembilan puluh sembilan kilometer persegi di pesisir dan pusat kota. Pantesan! Berarti Tugu, Mijen, Gunungpati, sampai Genuk waktu itu masih ikut Kendal, Kabupaten Semarang, dan Demak!',
+        'WADUH?! Sik tho! Kota Semarang dulu luasnya jebul cuma seperempatnya sekarang to?! Bener banget! Kenalin warga Semarang, aku Joni dan ini Mas Lum si Lumpia Semarang! Sebelum 1976, Kota Semarang cuma punya lima kecamatan inti sekitar sembilan puluh sembilan kilometer persegi di pesisir dan pusat kota. Pantesan wae! Berarti Tugu, Mijen, Gunungpati, sampai Genuk waktu itu masih ikut Kendal, Kabupaten Semarang, karo Demak lho!',
       voiceStyleOverride:
         'Explosive, panicked shock on the opening question, then lively playful back-and-forth banter.',
       districtCount: 5,
@@ -541,7 +550,7 @@ export const SEMARANG_STORY: StoryPack = {
         {
           speaker: 'maslum',
           pose: 'point',
-          text: 'Wah, langsung melebar! Tugu dan Mijen gabung dari Kendal, sementara Genuk di timur masuk dari Demak!',
+          text: 'Wah, langsung jembar tenan! Tugu karo Mijen gabung dari Kendal, lha Genuk nang sisi timur masuk dari Demak!',
           target: { point: [270, 244], midPoint: [672, 236] },
         },
         {
@@ -552,7 +561,7 @@ export const SEMARANG_STORY: StoryPack = {
         },
       ],
       narration:
-        'Betul! Lalu terbitlah PP Nomor 16 Tahun 1976 yang memperluas Kota Semarang hampir empat kali lipat! Wah, langsung melebar! Tugu dan Mijen gabung dari Kendal, sementara Genuk di timur masuk dari Demak! Ditambah Gunungpati dan lereng selatan dari Kabupaten Semarang, lengkaplah jadi sembilan kecamatan!',
+        'Betul! Lalu terbitlah PP Nomor 16 Tahun 1976 yang memperluas Kota Semarang hampir empat kali lipat! Wah, langsung jembar tenan! Tugu karo Mijen gabung dari Kendal, lha Genuk nang sisi timur masuk dari Demak! Ditambah Gunungpati dan lereng selatan dari Kabupaten Semarang, lengkaplah jadi sembilan kecamatan!',
       districtCount: 9,
       chimeType: 'start',
       focus: { cx: 482, cy: 374, zoom: 1.0 },
@@ -621,7 +630,7 @@ export const SEMARANG_STORY: StoryPack = {
         {
           speaker: 'maslum',
           pose: 'point',
-          text: 'Nah, tahun 1992 Semarang makin ramai ya, Joni—kok Semarang Selatan sampai dibelah lagi?',
+          text: 'Lha tahun 1992 Semarang tambah ramai ya—kok Semarang Selatan sampai dibelah maneh tho?',
           target: { point: [494, 320] },
         },
         {
@@ -632,7 +641,7 @@ export const SEMARANG_STORY: StoryPack = {
         },
       ],
       narration:
-        'Nah, tahun 1992 Semarang makin ramai ya, Joni—kok Semarang Selatan sampai dibelah lagi? Lewat PP Nomor 50 Tahun 1992, lahirlah Gajahmungkur di tepi Kali Garang dan Candisari di tanjakan Candi—jadi sebelas kecamatan!',
+        'Lha tahun 1992 Semarang tambah ramai ya—kok Semarang Selatan sampai dibelah maneh tho? Lewat PP Nomor 50 Tahun 1992, lahirlah Gajahmungkur di tepi Kali Garang dan Candisari di tanjakan Candi—jadi sebelas kecamatan!',
       districtCount: 11,
       chimeType: 'split',
       focus: { cx: 486, cy: 336, zoom: 1.92 },
@@ -689,12 +698,12 @@ export const SEMARANG_STORY: StoryPack = {
         {
           speaker: 'maslum',
           pose: 'point',
-          text: 'Ini dia Banyumanik sama Tembalang! Kawasan sejuk yang sekarang ramai mahasiswa dan perumahan, jadi tiga belas kecamatan!',
+          text: 'Nah iki dia, Banyumanik karo Tembalang! Wilayah adem sing sekarang ramai mahasiswa lan perumahan, dadi tiga belas kecamatan!',
           target: { point: [556, 468], midPoint: [668, 434] },
         },
       ],
       narration:
-        'Dari tanjakan Candi kita naik ke Semarang Atas—koridor selatan pun ikut dimekarkan! Ini dia Banyumanik sama Tembalang! Kawasan sejuk yang sekarang ramai mahasiswa dan perumahan, jadi tiga belas kecamatan!',
+        'Dari tanjakan Candi kita naik ke Semarang Atas—koridor selatan pun ikut dimekarkan! Nah iki dia, Banyumanik karo Tembalang! Wilayah adem sing sekarang ramai mahasiswa lan perumahan, dadi tiga belas kecamatan!',
       districtCount: 13,
       chimeType: 'split',
       focus: { cx: 586, cy: 446, zoom: 1.48 },
@@ -747,7 +756,7 @@ export const SEMARANG_STORY: StoryPack = {
         {
           speaker: 'maslum',
           pose: 'point',
-          text: 'Geser ke sisi timur dong, Joni! Arah Demak sana juga padat banget nih!',
+          text: 'Ayo geser nang sisi timur sik! Daerah arah Demak kono yo wis padat banget lho!',
           target: { point: [672, 236] },
         },
         {
@@ -758,7 +767,7 @@ export const SEMARANG_STORY: StoryPack = {
         },
       ],
       narration:
-        'Geser ke sisi timur dong, Joni! Arah Demak sana juga padat banget nih! Tepat! Lahirlah Kecamatan Gayamsari dari Semarang Timur dan Pedurungan dari koridor Genuk—total lima belas kecamatan!',
+        'Ayo geser nang sisi timur sik! Daerah arah Demak kono yo wis padat banget lho! Tepat! Lahirlah Kecamatan Gayamsari dari Semarang Timur dan Pedurungan dari koridor Genuk—total lima belas kecamatan!',
       districtCount: 15,
       chimeType: 'split',
       focus: { cx: 638, cy: 298, zoom: 1.56 },
@@ -815,12 +824,12 @@ export const SEMARANG_STORY: StoryPack = {
         {
           speaker: 'maslum',
           pose: 'point',
-          text: 'Resmi berdiri Kecamatan Ngaliyan! Genap enam belas kecamatan penuh di Kota Semarang!',
+          text: 'Akhirnya berdiri Kecamatan Ngaliyan! Genap enam belas kecamatan penuh nang Kota Semarang, lur!',
           target: { point: [292, 322] },
         },
       ],
       narration:
-        'Terakhir di sisi barat, kawasan antara Tugu, Mijen, dan Semarang Barat ikut ditata ulang! Resmi berdiri Kecamatan Ngaliyan! Genap enam belas kecamatan penuh di Kota Semarang!',
+        'Terakhir di sisi barat, kawasan antara Tugu, Mijen, dan Semarang Barat ikut ditata ulang! Akhirnya berdiri Kecamatan Ngaliyan! Genap enam belas kecamatan penuh nang Kota Semarang, lur!',
       districtCount: 16,
       chimeType: 'split',
       focus: { cx: 314, cy: 300, zoom: 1.62 },
@@ -866,7 +875,7 @@ export const SEMARANG_STORY: StoryPack = {
         {
           speaker: 'maslum',
           pose: 'point',
-          text: 'Keren banget! Dari cuma seperempat wilayah, Semarang kini menyatu indah dari pesisir Laut Jawa sampai perbukitan selatan!',
+          text: 'Apik tenan, lur! Dari cuma seperempat wilayah, Semarang saiki nyatu indah dari pesisir Laut Jawa sampai perbukitan selatan!',
           target: { point: [482, 320], midPoint: [272, 444] },
         },
         {
@@ -878,12 +887,12 @@ export const SEMARANG_STORY: StoryPack = {
         {
           speaker: 'maslum',
           pose: 'sungkem',
-          text: 'Jangan lupa like dan follow supaya aku dan Joni bisa membahas sampai ke daerahmu—komen di bawah ya!',
+          text: 'Ojo lali like karo follow supaya aku lan Joni bisa bahas sampai nang daerahmu—komen nang ngisor ya!',
           target: { point: [482, 374] },
         },
       ],
       narration:
-        'Keren banget! Dari cuma seperempat wilayah, Semarang kini menyatu indah dari pesisir Laut Jawa sampai perbukitan selatan! Semua hasil gabungan 1976 dan pemekaran 1992 berpadu menjadi metropolitan Jawa Tengah masa kini! Jangan lupa like dan follow supaya aku dan Joni bisa membahas sampai ke daerahmu—komen di bawah ya!',
+        'Apik tenan, lur! Dari cuma seperempat wilayah, Semarang saiki nyatu indah dari pesisir Laut Jawa sampai perbukitan selatan! Semua hasil gabungan 1976 dan pemekaran 1992 berpadu menjadi metropolitan Jawa Tengah masa kini! Ojo lali like karo follow supaya aku lan Joni bisa bahas sampai nang daerahmu—komen nang ngisor ya!',
       districtCount: 16,
       chimeType: 'finale',
       focus: { cx: 482, cy: 374, zoom: 0.98 },

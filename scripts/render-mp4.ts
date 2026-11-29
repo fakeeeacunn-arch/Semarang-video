@@ -271,18 +271,21 @@ async function loadOrFetchEraWav(
   const turns = hasDialogue
     ? dialogue!.map((d) => {
         const profile = getMascotVoiceProfile(d.speaker);
+        const combinedStyle = d.styleOverride
+          ? `${profile.style} ${d.styleOverride}`
+          : profile.style;
         return {
           speaker: profile.mascotName,
           voiceName: profile.voiceName,
           text: d.text.trim(),
-          style: (d.styleOverride || profile.style).trim(),
+          style: combinedStyle.trim(),
         };
       })
     : [];
 
   const hash = hasDialogue
     ? getCacheHash(
-        `multi::${turns
+        `multi-v2::${turns
           .map((t) => `${t.speaker}:${t.voiceName}:${t.style || ''}:${t.text}`)
           .join('|')}`,
       )
@@ -331,7 +334,7 @@ async function loadOrFetchEraWav(
           {
             role: 'user',
             parts: turns.map((t) => ({
-              text: `${t.speaker}: ${t.text}`,
+              text: t.text,
               speechMetadata: { speaker: t.speaker, style: t.style || DEFAULT_STYLE },
             })),
           },
